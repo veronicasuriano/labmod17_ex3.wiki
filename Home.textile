@@ -1,0 +1,32 @@
+Welcome to the labmod17_ex3 wiki!
+TUTORIAL LAVABO
+
+Per la modellazione del lavabo Bagnella di Duravit, sono partita come forma base dal cilindro cercando di mantenere le proporzioni delle due immagini.
+
+Converto il cilindro in Editable Poly, seleziono con polygon e con il comando scale incomincio a dare una forma al cilindro.
+
+!https://github.com/veronicasuriano/labmod17_ex3/blob/master/img/tutorial/Screenshot%20(88).png!
+
+!https://github.com/veronicasuriano/labmod17_ex3/blob/master/img/tutorial/Screenshot%20(89).png!
+
+!https://github.com/veronicasuriano/labmod17_ex3/blob/master/img/tutorial/Screenshot%20(90).png!
+
+!https://github.com/veronicasuriano/labmod17_ex3/blob/master/img/tutorial/Screenshot%20(91).png!
+
+Seleziono la faccia inferiore e la estrudo.
+
+!https://github.com/veronicasuriano/labmod17_ex3/blob/master/img/tutorial/Screenshot%20(93).png!
+
+!https://github.com/veronicasuriano/labmod17_ex3/blob/master/img/tutorial/Screenshot%20(94).png!
+
+Seleziono la faccia superiore con Polygon e la restringo con il comando inset.
+
+!https://github.com/veronicasuriano/labmod17_ex3/blob/master/img/tutorial/Screenshot%20(95).png!
+
+Dopo aver rimosso la faccia superiore, con il comando extrude e sposta, completo la parte concava superiore del lavabo.
+
+!https://github.com/veronicasuriano/labmod17_ex3/blob/master/img/tutorial/Screenshot%20(96).png!
+
+!https://github.com/veronicasuriano/labmod17_ex3/blob/master/img/tutorial/Screenshot%20(98).png!
+
+!https://github.com/veronicasuriano/labmod17_ex3/blob/master/img/tutorial/Screenshot%20(99).png!
